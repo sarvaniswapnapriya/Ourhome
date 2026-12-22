@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "928534156510",
+    "project_id": "myhome-dccd1",
+    "storage_bucket": "myhome-dccd1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:928534156510:android:1cbcf4466118b76a649e4f",
+        "android_client_info": {
+          "package_name": "com.ourhome.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCg0KY1AGqDPY_5PmXaEqpkz7itQL0ujn0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
